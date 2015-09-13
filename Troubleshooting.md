@@ -1,1 +1,1 @@
-[[500 error on service athentication]]
+[[500 error on service authentication]]
